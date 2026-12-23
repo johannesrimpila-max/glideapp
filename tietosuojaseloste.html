@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GlideApp: tietosuojaseloste</title>
+<style>
+:root { color-scheme: light dark; --bg: #f6f9fb; --ink: #0d1b26; --soft: #51626f; --link: #00647f; --rule: #d5dfe6; }
+@media (prefers-color-scheme: dark) { :root { --bg: #050f1a; --ink: #eef4f8; --soft: #9db0be; --link: #5fdcf5; --rule: #1d2d3b; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .25rem; text-wrap: balance; }
+h2 { font-size: 1.25rem; line-height: 1.3; margin: 0 0 .5rem; }
+h3 { font-size: 1.0625rem; margin: 1rem 0 .25rem; }
+section { border-top: 1px solid var(--rule); padding-top: 1.5rem; margin-top: 1.75rem; }
+p { margin: 0 0 .75rem; overflow-wrap: anywhere; }
+ul { margin: 0 0 .75rem; padding-left: 1.2rem; }
+li { margin-bottom: .6rem; }
+a { color: var(--link); text-underline-offset: .2em; }
+.date { color: var(--soft); }
+.links a { display: inline-block; margin-right: 1.25rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>GlideApp: tietosuojaseloste</h1>
+<p class="date">Päivitetty 23.12.2026</p>
+<section>
+<h2>Lyhyesti</h2>
+<ul>
+<li>Hiihtosi, sykkeesi, reittisi ja merkintäsi ovat omissa laitteissasi. Kehittäjällä ei ole palvelinta, eikä kehittäjä näe niitä.</li>
+<li>Sovelluksessa ei ole käyttäjätiliä, mainoksia, analytiikkaa eikä seurantaa. Tietoja ei myydä.</li>
+<li>Verkkoon lähtee vain sijaintitietoa säätä, paikannimiä ja karttoja varten.</li>
+</ul>
+</section>
+<section>
+<h2>Kuka vastaa sovelluksesta</h2>
+<p>GlideAppin kehittäjä ja rekisterinpitäjä on Johannes Rimpiläinen. Voit kysyä tietosuojasta sähköpostilla. Osoitettasi ja viestiäsi käytetään vain vastaamiseen, ja ne säilytetään vain asian hoitamisen ajan.</p>
+<p class="links"><a href="mailto:johannes.rimpila@gmail.com">johannes.rimpila@gmail.com</a></p>
+</section>
+<section>
+<h2>Mitä tietoja sovellus käsittelee</h2>
+<p>Tietoja käytetään vain hiihtopäiväkirjaan, tilastoihin, karttoihin ja suksiehdotuksiin. Laskenta tehdään laitteessasi. Terveystietoja ei käytetä mainontaan eikä luovuteta muille.</p>
+<ul>
+<li>Hiihdot: aika, kesto, matka, nopeus, syke, aktiivienergia, korkeus ja reitti. Ne tulevat luvallasi Apple Terveydestä, iPhonen tai Apple Watchin tallennuksesta tai valitsemastasi GPX- tai TCX-tiedostosta.</li>
+<li>Sijainti: hiihdon tallennuksen aikana, myös näytön ollessa lukittuna. Lisäksi lähisäätä varten, jos valitset nykyisen sijainnin.</li>
+<li>Omat merkinnät: sukset, huollot, tarrojen tiedot, luisto- ja pitoarviot, lumi, latu ja paikkojen nimet.</li>
+<li>Kuvat: sovellus saa vain kuvat, jotka itse otat tai valitset. Tarran teksti luetaan kuvasta puhelimessa.</li>
+<li>Tallennettu hiihto viedään Apple Terveyteen luvallasi.</li>
+</ul>
+</section>
+<section>
+<h2>Mitä laitteestasi lähtee</h2>
+<ul>
+<li>Sää, Open-Meteo: vain jos otat säähaun käyttöön. Palveluun lähetetään 0,1 asteeseen eli noin 5–10 kilometrin tarkkuuteen pyöristetty sijainti ja menneistä hiihdoista päivämäärä. Palvelu näkee myös IP-osoitteesi. Open-Meteo on sveitsiläinen palvelu, joka vastaa itse omasta käsittelystään. Se kertoo noudattavansa EU:n tietosuoja-asetusta, ei luovuta lokitietoja muille ja poistaa ne 90 päivän kuluttua.</li>
+<li>Paikannimet ja kartat, Apple: jos hiihdossa on GPS-reitti, sen lähtöpaikan sijainti lähetetään Applelle alueen nimen hakemista varten. Kartat ladataan Applelta näytettävältä alueelta. Reittiä ei lähetetä.</li>
+<li>Vapaaehtoinen tuki, Apple: maksun käsittelee App Store. Kehittäjä ei saa maksutietojasi.</li>
+<li>Virheraportit, Apple: jos olet sallinut iPhonen asetuksissa tietojen jakamisen kehittäjille, Apple voi antaa kehittäjälle kaatumis- ja käyttötietoja. Niissä ei ole päiväkirjasi tietoja.</li>
+</ul>
+<p class="links"><a href="https://open-meteo.com/en/terms">Open-Meteon tietosuoja</a> <a href="https://www.apple.com/fi/legal/privacy/">Applen tietosuoja</a></p>
+</section>
+<section>
+<h2>Varmuuskopiot</h2>
+<ul>
+<li>iPhonen omaan varmuuskopioon, joka voi olla iCloudissa, menevät sukset kuvineen ja omat merkintäsi. Harjoitukset, syke ja reitit eivät mene sinne sovelluksesta.</li>
+<li>Kun tallennat varmuuskopion itse, tiedostossa ovat kaikki sovelluksen tiedot, myös syke ja reitit. Tiedostoa ei ole salattu. Sinä valitset, mihin se tallennetaan.</li>
+</ul>
+</section>
+<section>
+<h2>Säilytys ja poistaminen</h2>
+<ul>
+<li>Tiedot säilyvät laitteessasi, kunnes poistat ne tai sovelluksen.</li>
+<li>Hiihdon poistaminen piilottaa sen, ja sen voi palauttaa asetuksista. Kaikki GlideAppin tiedot poistuvat laitteista, kun poistat sovelluksen iPhonesta ja Apple Watchista.</li>
+<li>Terveyteen tallennetut harjoitukset, iPhonen varmuuskopiot ja itse tallentamasi tiedostot säilyvät. Voit poistaa ne niiden omista paikoista.</li>
+</ul>
+</section>
+<section>
+<h2>Luvat</h2>
+<p>Terveystietojen, sijainnin, kameran ja säähaun käyttö perustuu antamaasi lupaan. Voit perua sen milloin tahansa. Sovellus toimii ilman lupiakin, mutta osa toiminnoista jää pois.</p>
+<ul>
+<li>Terveys: Terveys-apissa GlideAppin kohdalla.</li>
+<li>Sijainti ja kamera: iPhonen asetuksissa GlideAppin kohdalla.</li>
+<li>Säähaku: GlideAppin asetuksissa.</li>
+</ul>
+</section>
+<section>
+<h2>Oikeutesi</h2>
+<p>Sinulla on oikeus nähdä, korjata, siirtää ja poistaa tietosi sekä vastustaa tai rajoittaa niiden käsittelyä. Koska tiedot ovat laitteessasi, voit tehdä tämän itse sovelluksessa. Kehittäjällä ei ole niistä kopiota. Sähköpostiviestejäsi koskevissa pyynnöissä voit ottaa yhteyttä kehittäjään.</p>
+<p>Voit tehdä valituksen myös tietosuojavaltuutetulle.</p>
+<p class="links"><a href="https://tietosuoja.fi/">Tietosuojavaltuutetun toimisto</a></p>
+</section>
+<section>
+<h2>Muutokset</h2>
+<p>Jos seloste muuttuu, uusi versio ja sen päiväys julkaistaan sovelluksessa ja verkkosivulla.</p>
+</section>
+</main>
+</body>
+</html>
