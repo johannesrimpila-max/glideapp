@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GlideApp: integritetspolicy</title>
+<style>
+:root { color-scheme: light dark; --bg: #f6f9fb; --ink: #0d1b26; --soft: #51626f; --link: #00647f; --rule: #d5dfe6; }
+@media (prefers-color-scheme: dark) { :root { --bg: #050f1a; --ink: #eef4f8; --soft: #9db0be; --link: #5fdcf5; --rule: #1d2d3b; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .25rem; text-wrap: balance; }
+h2 { font-size: 1.25rem; line-height: 1.3; margin: 0 0 .5rem; }
+h3 { font-size: 1.0625rem; margin: 1rem 0 .25rem; }
+section { border-top: 1px solid var(--rule); padding-top: 1.5rem; margin-top: 1.75rem; }
+p { margin: 0 0 .75rem; overflow-wrap: anywhere; }
+ul { margin: 0 0 .75rem; padding-left: 1.2rem; }
+li { margin-bottom: .6rem; }
+a { color: var(--link); text-underline-offset: .2em; }
+.date { color: var(--soft); }
+.links a, .links span { display: inline-block; margin-right: 1.25rem; }
+nav { margin-bottom: 1.5rem; }
+</style>
+</head>
+<body>
+<main>
+<nav class="links"><a href="../tietosuojaseloste.html" hreflang="fi" lang="fi">Suomi</a> <a href="../en/tietosuojaseloste.html" hreflang="en" lang="en">English</a> <span aria-current="page">Svenska</span> <a href="../nb/tietosuojaseloste.html" hreflang="nb" lang="nb">Norsk</a></nav>
+<h1>GlideApp: integritetspolicy</h1>
+<p class="date">Uppdaterad 23 december 2026</p>
+<section>
+<h2>I korthet</h2>
+<ul>
+<li>Dina turer, din puls, dina rutter och dina anteckningar finns på dina egna enheter. Utvecklaren har ingen server och ser dem inte.</li>
+<li>Appen har inget användarkonto, ingen reklam, ingen analys och ingen spårning. Uppgifter säljs inte.</li>
+<li>Det enda som skickas över internet är platsuppgifter för väder, ortnamn och kartor.</li>
+</ul>
+</section>
+<section>
+<h2>Vem ansvarar för appen</h2>
+<p>Utvecklare av GlideApp och personuppgiftsansvarig är Johannes Rimpiläinen. Du kan ställa frågor om dataskydd via e-post. Din adress och ditt meddelande används bara för att svara dig och sparas bara så länge ärendet hanteras.</p>
+<p class="links"><a href="mailto:johannes.rimpila@gmail.com">johannes.rimpila@gmail.com</a></p>
+</section>
+<section>
+<h2>Vilka uppgifter appen behandlar</h2>
+<p>Uppgifterna används bara för skiddagboken, statistik, kartor och skidförslag. Beräkningarna görs på din enhet. Hälsouppgifter används inte för reklam och lämnas inte ut till andra.</p>
+<ul>
+<li>Turer: tidpunkt, varaktighet, distans, hastighet, puls, aktiv energi, höjd och rutt. De kommer med din tillåtelse från Apple Hälsa, från en inspelning på iPhone eller Apple Watch eller från en GPX- eller TCX-fil som du väljer.</li>
+<li>Plats: medan en tur spelas in, även när skärmen är låst. Dessutom för lokalt väder om du väljer din nuvarande plats.</li>
+<li>Egna anteckningar: skidor, service, uppgifter från etiketter, betyg för glid och fäste, snö, spår och namn på platser.</li>
+<li>Bilder: appen får bara de bilder som du själv tar eller väljer. Texten på en etikett läses från bilden i telefonen.</li>
+<li>En inspelad tur exporteras till Apple Hälsa med din tillåtelse.</li>
+</ul>
+</section>
+<section>
+<h2>Vad som lämnar din enhet</h2>
+<ul>
+<li>Väder, Open-Meteo: bara om du slår på väderhämtningen. Till tjänsten skickas en plats som avrundats till 0,1 grader, det vill säga en noggrannhet på cirka 5–10 kilometer, och för tidigare turer datumet. Tjänsten ser även din IP-adress. Open-Meteo är en schweizisk tjänst som själv ansvarar för sin egen behandling. Den uppger att den följer EU:s dataskyddsförordning (GDPR), inte lämnar ut loggdata till andra och raderar dem efter 90 dagar.</li>
+<li>Ortnamn och kartor, Apple: om en tur har en GPS-rutt skickas startplatsens position till Apple för att hämta områdets namn. Kartor laddas ner från Apple för det område som visas. Rutten skickas inte.</li>
+<li>Frivilligt stöd, Apple: betalningen hanteras av App Store. Utvecklaren får inte dina betalningsuppgifter.</li>
+<li>Felrapporter, Apple: om du i iPhones inställningar har tillåtit att data delas med utvecklare kan Apple ge utvecklaren krasch- och användningsdata. De innehåller inga uppgifter från din dagbok.</li>
+</ul>
+<p class="links"><a href="https://open-meteo.com/en/terms">Dataskydd hos Open-Meteo</a> <a href="https://www.apple.com/se/legal/privacy/">Dataskydd hos Apple</a></p>
+</section>
+<section>
+<h2>Säkerhetskopior</h2>
+<ul>
+<li>Skidorna med bilder och dina egna anteckningar följer med i iPhones egen säkerhetskopia, som kan finnas i iCloud. Träningspass, puls och rutter hamnar inte där från appen.</li>
+<li>När du själv sparar en säkerhetskopia innehåller filen alla uppgifter i appen, även puls och rutter. Filen är inte krypterad. Du väljer var den sparas.</li>
+</ul>
+</section>
+<section>
+<h2>Lagring och radering</h2>
+<ul>
+<li>Uppgifterna finns kvar på din enhet tills du raderar dem eller appen.</li>
+<li>När du tar bort en tur döljs den, och den kan återställas i inställningarna. Alla uppgifter i GlideApp raderas från enheterna när du raderar appen från iPhone och Apple Watch.</li>
+<li>Träningspass som sparats i Hälsa, iPhones säkerhetskopior och filer som du själv har sparat finns kvar. Du kan radera dem där de är lagrade.</li>
+</ul>
+</section>
+<section>
+<h2>Behörigheter</h2>
+<p>Användningen av hälsouppgifter, plats, kamera och väderhämtning grundar sig på det tillstånd du har gett. Du kan återkalla det när som helst. Appen fungerar även utan behörigheterna, men en del funktioner är då inte tillgängliga.</p>
+<ul>
+<li>Hälsa: i appen Hälsa, under GlideApp.</li>
+<li>Plats och kamera: i iPhones inställningar, under GlideApp.</li>
+<li>Väderhämtning: i GlideApps inställningar.</li>
+</ul>
+</section>
+<section>
+<h2>Dina rättigheter</h2>
+<p>Du har rätt att få tillgång till, rätta, flytta och radera dina uppgifter samt att invända mot eller begränsa behandlingen av dem. Eftersom uppgifterna finns på din enhet kan du göra detta själv i appen. Utvecklaren har ingen kopia av dem. Om din begäran gäller dina e-postmeddelanden kan du kontakta utvecklaren.</p>
+<p>Du kan också lämna in ett klagomål till dataombudsmannen i Finland.</p>
+<p class="links"><a href="https://tietosuoja.fi/sv/">Dataombudsmannens byrå i Finland</a></p>
+</section>
+<section>
+<h2>Ändringar</h2>
+<p>Om policyn ändras publiceras den nya versionen och dess datum i appen och på webbsidan.</p>
+</section>
+</main>
+</body>
+</html>
