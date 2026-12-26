@@ -27,7 +27,7 @@ nav { margin-bottom: 1.5rem; }
 <main>
 <nav class="links"><span aria-current="page">Suomi</span> <a href="en/tietosuojaseloste.html" hreflang="en" lang="en">English</a> <a href="sv/tietosuojaseloste.html" hreflang="sv" lang="sv">Svenska</a> <a href="nb/tietosuojaseloste.html" hreflang="nb" lang="nb">Norsk</a></nav>
 <h1>GlideApp: tietosuojaseloste</h1>
-<p class="date">Päivitetty 23.12.2026</p>
+<p class="date">Päivitetty 26.12.2026</p>
 <section>
 <h2>Lyhyesti</h2>
 <ul>
@@ -45,8 +45,10 @@ nav { margin-bottom: 1.5rem; }
 <h2>Mitä tietoja sovellus käsittelee</h2>
 <p>Tietoja käytetään vain hiihtopäiväkirjaan, tilastoihin, karttoihin ja suksiehdotuksiin. Laskenta tehdään laitteessasi. Terveystietoja ei käytetä mainontaan eikä luovuteta muille.</p>
 <ul>
-<li>Hiihdot: aika, kesto, matka, nopeus, syke, aktiivienergia, korkeus ja reitti. Ne tulevat luvallasi Apple Terveydestä, iPhonen tai Apple Watchin tallennuksesta tai valitsemastasi GPX- tai TCX-tiedostosta.</li>
+<li>Hiihdot: aika, kesto, matka, nopeus, syke, aktiivienergia, korkeus ja reitti. Ne tulevat luvallasi Apple Terveydestä, iPhonen tai Apple Watchin tallennuksesta tai valitsemistasi harjoitustiedostoista. Garminin tietopaketista otetaan vain maastohiihdot. Terveydestä luetaan maastohiihtojen lisäksi muiden sovellusten muuna lajina tallentamat treenit, jotta sovellus voi kysyä, olivatko ne hiihtoja.</li>
 <li>Sijainti: hiihdon tallennuksen aikana, myös näytön ollessa lukittuna. Lisäksi lähisäätä varten, jos valitset nykyisen sijainnin.</li>
+<li>Sykemittari: jos yhdistät sykevyön tai kellon Bluetoothilla, syke luetaan siitä iPhonen tallennuksen aikana. Valitsemasi mittarin nimi ja tunniste jäävät puhelimeen.</li>
+<li>Garmin-kello: kellon GlideApp tallentaa hiihdon, sykkeen ja reitin tavalliseksi treeniksi, joka siirtyy Garmin Connectiin kuten muutkin treenisi. Garmin vastaa siitä omien ehtojensa mukaan. Jos yhdistät kellon iPhoneen, hiihto tulee GlideAppiin suoraan Bluetoothilla, ja kelloon lähetetään suksiesi nimet. Kello valitaan Garmin Connect -sovelluksessa, joka antaa GlideAppille kellon nimen ja tunnisteen. iPhonesta GlideApp ei lähetä hiihtojasi Garminille.</li>
 <li>Omat merkinnät: sukset, huollot, tarrojen tiedot, luisto- ja pitoarviot, lumi, latu ja paikkojen nimet.</li>
 <li>Kuvat: sovellus saa vain kuvat, jotka itse otat tai valitset. Tarran teksti luetaan kuvasta puhelimessa.</li>
 <li>Tallennettu hiihto viedään Apple Terveyteen luvallasi.</li>
@@ -56,7 +58,7 @@ nav { margin-bottom: 1.5rem; }
 <h2>Mitä laitteestasi lähtee</h2>
 <ul>
 <li>Sää, Open-Meteo: vain jos otat säähaun käyttöön. Palveluun lähetetään 0,1 asteeseen eli noin 5–10 kilometrin tarkkuuteen pyöristetty sijainti ja menneistä hiihdoista päivämäärä. Palvelu näkee myös IP-osoitteesi. Open-Meteo on sveitsiläinen palvelu, joka vastaa itse omasta käsittelystään. Se kertoo noudattavansa EU:n tietosuoja-asetusta, ei luovuta lokitietoja muille ja poistaa ne 90 päivän kuluttua.</li>
-<li>Paikannimet ja kartat, Apple: jos hiihdossa on GPS-reitti, sen lähtöpaikan sijainti lähetetään Applelle alueen nimen hakemista varten. Kartat ladataan Applelta näytettävältä alueelta. Reittiä ei lähetetä.</li>
+<li>Paikannimet ja kartat, Apple: jos hiihdossa on GPS-reitti, sen lähtöpaikan sijainti lähetetään Applelle alueen nimen hakemista varten. Jos haet paikkaa nimellä, hakusana lähetetään Applelle. Kartat ladataan Applelta näytettävältä alueelta. Reittiä ei lähetetä.</li>
 <li>Vapaaehtoinen tuki, Apple: maksun käsittelee App Store. Kehittäjä ei saa maksutietojasi.</li>
 <li>Virheraportit, Apple: jos olet sallinut iPhonen asetuksissa tietojen jakamisen kehittäjille, Apple voi antaa kehittäjälle kaatumis- ja käyttötietoja. Niissä ei ole päiväkirjasi tietoja.</li>
 </ul>
@@ -79,10 +81,10 @@ nav { margin-bottom: 1.5rem; }
 </section>
 <section>
 <h2>Luvat</h2>
-<p>Terveystietojen, sijainnin, kameran ja säähaun käyttö perustuu antamaasi lupaan. Voit perua sen milloin tahansa. Sovellus toimii ilman lupiakin, mutta osa toiminnoista jää pois.</p>
+<p>Terveystietojen, sijainnin, kameran, Bluetoothin ja säähaun käyttö perustuu antamaasi lupaan. Voit perua sen milloin tahansa. Sovellus toimii ilman lupiakin, mutta osa toiminnoista jää pois.</p>
 <ul>
 <li>Terveys: Terveys-apissa GlideAppin kohdalla.</li>
-<li>Sijainti ja kamera: iPhonen asetuksissa GlideAppin kohdalla.</li>
+<li>Sijainti, kamera ja Bluetooth: iPhonen asetuksissa GlideAppin kohdalla.</li>
 <li>Säähaku: GlideAppin asetuksissa.</li>
 </ul>
 </section>
