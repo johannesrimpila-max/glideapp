@@ -27,7 +27,7 @@ nav { margin-bottom: 1.5rem; }
 <main>
 <nav class="links"><a href="../tietosuojaseloste.html" hreflang="fi" lang="fi">Suomi</a> <a href="../en/tietosuojaseloste.html" hreflang="en" lang="en">English</a> <span aria-current="page">Svenska</span> <a href="../nb/tietosuojaseloste.html" hreflang="nb" lang="nb">Norsk</a></nav>
 <h1>GlideApp: integritetspolicy</h1>
-<p class="date">Uppdaterad 23 december 2026</p>
+<p class="date">Uppdaterad 26 december 2026</p>
 <section>
 <h2>I korthet</h2>
 <ul>
@@ -45,8 +45,10 @@ nav { margin-bottom: 1.5rem; }
 <h2>Vilka uppgifter appen behandlar</h2>
 <p>Uppgifterna används bara för skiddagboken, statistik, kartor och skidförslag. Beräkningarna görs på din enhet. Hälsouppgifter används inte för reklam och lämnas inte ut till andra.</p>
 <ul>
-<li>Turer: tidpunkt, varaktighet, distans, hastighet, puls, aktiv energi, höjd och rutt. De kommer med din tillåtelse från Apple Hälsa, från en inspelning på iPhone eller Apple Watch eller från en GPX- eller TCX-fil som du väljer.</li>
+<li>Turer: tidpunkt, varaktighet, distans, hastighet, puls, aktiv energi, höjd och rutt. De kommer med din tillåtelse från Apple Hälsa, från en inspelning på iPhone eller Apple Watch eller från träningsfiler som du väljer. Från ett datapaket från Garmin tas bara längdskidåkning med. Utöver längdskidåkning läser appen pass som andra appar har sparat som en annan sport, så att den kan fråga om de var skidturer.</li>
 <li>Plats: medan en tur spelas in, även när skärmen är låst. Dessutom för lokalt väder om du väljer din nuvarande plats.</li>
+<li>Pulsmätare: om du ansluter ett pulsbälte eller en klocka via Bluetooth läses pulsen från den medan du spelar in med iPhone. Den valda mätarens namn och identifierare stannar i telefonen.</li>
+<li>Garmin-klocka: GlideApp på klockan registrerar skidturen, pulsen och rutten som ett vanligt träningspass, som förs över till Garmin Connect precis som dina andra pass. Garmin ansvarar för det enligt sina egna villkor. Om du ansluter klockan till iPhone kommer skidturen till GlideApp direkt via Bluetooth, och namnen på dina skidor skickas till klockan. Klockan väljs i appen Garmin Connect, som ger GlideApp klockans namn och identifierare. GlideApp på iPhone skickar inte dina skidturer till Garmin.</li>
 <li>Egna anteckningar: skidor, service, uppgifter från etiketter, betyg för glid och fäste, snö, spår och namn på platser.</li>
 <li>Bilder: appen får bara de bilder som du själv tar eller väljer. Texten på en etikett läses från bilden i telefonen.</li>
 <li>En inspelad tur exporteras till Apple Hälsa med din tillåtelse.</li>
@@ -56,7 +58,7 @@ nav { margin-bottom: 1.5rem; }
 <h2>Vad som lämnar din enhet</h2>
 <ul>
 <li>Väder, Open-Meteo: bara om du slår på väderhämtningen. Till tjänsten skickas en plats som avrundats till 0,1 grader, det vill säga en noggrannhet på cirka 5–10 kilometer, och för tidigare turer datumet. Tjänsten ser även din IP-adress. Open-Meteo är en schweizisk tjänst som själv ansvarar för sin egen behandling. Den uppger att den följer EU:s dataskyddsförordning (GDPR), inte lämnar ut loggdata till andra och raderar dem efter 90 dagar.</li>
-<li>Ortnamn och kartor, Apple: om en tur har en GPS-rutt skickas startplatsens position till Apple för att hämta områdets namn. Kartor laddas ner från Apple för det område som visas. Rutten skickas inte.</li>
+<li>Ortnamn och kartor, Apple: om en tur har en GPS-rutt skickas startplatsens position till Apple för att hämta områdets namn. Om du söker en plats efter namn skickas sökordet till Apple. Kartor laddas ner från Apple för det område som visas. Rutten skickas inte.</li>
 <li>Frivilligt stöd, Apple: betalningen hanteras av App Store. Utvecklaren får inte dina betalningsuppgifter.</li>
 <li>Felrapporter, Apple: om du i iPhones inställningar har tillåtit att data delas med utvecklare kan Apple ge utvecklaren krasch- och användningsdata. De innehåller inga uppgifter från din dagbok.</li>
 </ul>
@@ -79,10 +81,10 @@ nav { margin-bottom: 1.5rem; }
 </section>
 <section>
 <h2>Behörigheter</h2>
-<p>Användningen av hälsouppgifter, plats, kamera och väderhämtning grundar sig på det tillstånd du har gett. Du kan återkalla det när som helst. Appen fungerar även utan behörigheterna, men en del funktioner är då inte tillgängliga.</p>
+<p>Användningen av hälsouppgifter, plats, kamera, Bluetooth och väderhämtning grundar sig på det tillstånd du har gett. Du kan återkalla det när som helst. Appen fungerar även utan behörigheterna, men en del funktioner är då inte tillgängliga.</p>
 <ul>
 <li>Hälsa: i appen Hälsa, under GlideApp.</li>
-<li>Plats och kamera: i iPhones inställningar, under GlideApp.</li>
+<li>Plats, kamera och Bluetooth: i iPhones inställningar, under GlideApp.</li>
 <li>Väderhämtning: i GlideApps inställningar.</li>
 </ul>
 </section>
